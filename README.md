@@ -1,7 +1,8 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,45:6D5BD0,100:22D3EE&height=190&section=header&text=DATA%20CLEANING%20%26%20PREPROCESSING&fontSize=27&fontColor=FFFFFF&fontAlignY=38&desc=Internship%20Task%201%20%7C%20Python%20%26%20Pandas&descAlignY=62&descSize=16" width="100%"/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:101827,50:A78BFA,100:22D3EE&height=190&section=header&text=DATA%20CLEANING%20AND%20PREPROCESSING&fontSize=27&fontColor=FFFFFF&fontAlignY=38" width="100%" alt="Data Cleaning and Preprocessing Header"/>
 
 <h2>📊 WhatsApp Reviews — Data Quality Pipeline</h2>
 
